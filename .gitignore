@@ -1,0 +1,32 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Dropbox cache
+.dropbox
+.dropbox.attr
+.dropbox.cache/
+
+# Build artifacts
+node_modules/
+dist/
+build/
+.cache/
+*.log
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Python (in case)
+__pycache__/
+*.pyc
+.venv/
+venv/
